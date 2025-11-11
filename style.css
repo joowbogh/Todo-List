@@ -1,0 +1,123 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+:root {
+  --bg-purple: #540863;
+  --bg-pink: #92487a;
+  --peach: #e49ba6;
+  --sunset: #ffd3d5;
+}
+main {
+  background: var(--bg-purple);
+  height: 100vh;
+  width: 100%;
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background: var(--bg-pink);
+  flex-direction: column;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 50%;
+  height: 60%;
+  border-radius: 30px;
+}
+.titl {
+  display: flex;
+  align-items: center;
+  font-size: 28px;
+  color: #000;
+}
+.titl img {
+  width: 60px;
+  height: 60px;
+  margin-left: 20px;
+}
+.inp-bnt {
+  width: 60%;
+}
+.inp-bnt input {
+  border: none;
+  outline: none;
+  background: var(--peach);
+  width: 70%;
+  padding: 15px;
+  border-radius: 25px;
+  box-shadow: 1px 1px 3px var(--sunset);
+}
+.inp-bnt button {
+  width: 20%;
+  background: var(--peach);
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  margin-left: 30px;
+  cursor: pointer;
+  box-shadow: 1px 1px 3px var(--sunset);
+}
+
+#list-items {
+  width: 100%;
+}
+
+#list-items ul li {
+  list-style: none;
+  color: var(--sunset);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50%;
+  margin: 10px auto;
+  padding: 1px;
+  font-size: 18px;
+  position: relative;
+  font-weight: 700;
+}
+
+#list-items ul li::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: url("https://png.pngtree.com/png-vector/20230915/ourmid/pngtree-circle-with-empty-set-symbol-png-image_10077955.png")
+    center/cover;
+  position: absolute;
+  left: -35px;
+  cursor: pointer;
+}
+
+#list-items ul li.Check{
+  text-decoration: line-through;
+  font-weight: 300;
+
+}
+
+#list-items ul li.Check::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: url("./pngwing.com.png")center/cover;
+  position: absolute;
+  left: -35px;
+  cursor: pointer;
+}
+
+#list-items ul li span {
+  color: #000;
+  font-size: 25px;
+  position: absolute;
+  right: 0px;
+  top: 1px;
+  cursor: pointer;
+  font-weight: 500;
+}
